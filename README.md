@@ -90,11 +90,3 @@ When no resistor is inserted, `A0` is pulled up to `5V` (`ADC ≈ 1023`), and th
    ```
 4. Select your board (e.g. **Arduino Uno**) and USB **Port**, then click **Upload**.
 
----
-
-## Troubleshooting & Accuracy Tips
-
-- **Backlight is on, but no text appears:** Slowly turn the small blue potentiometer (contrast trimmer) on the back of the I2C module with a screwdriver.
-- **Still no text:** Change the I2C address in the code from `0x27` to `0x3F` and re-upload.
-- **Best accuracy range:** A single `330 Ω` reference resistor is most accurate between roughly **`50 Ω` and `3.3 kΩ`**. For higher resistances (e.g. `10 kΩ` – `100 kΩ`), swap `R1` to a `10 kΩ` resistor and update `const float R1 = 10000.0;`.
-- **Precision tip:** Measure your reference resistor `R1` with a multimeter and enter its exact measured value in the code to eliminate resistor tolerance error.
