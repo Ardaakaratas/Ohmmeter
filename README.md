@@ -4,8 +4,7 @@ A simple, solderless **Arduino Ohmmeter** that measures unknown resistor values 
 
 ## Video
 
-
-
+https://github.com/user-attachments/assets/308398b8-9d97-4b17-b7ec-b46e5b897bf2
 
 ## Features
 
